@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local chain data
+/data/*.json
+
+# Optional env files
+.env
